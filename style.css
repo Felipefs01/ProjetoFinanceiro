@@ -1,0 +1,21 @@
+/* tags */
+
+h1 {
+  color: aqua;
+  font-size: 50px;
+}
+/* ID */
+#primeiro-paragrafo {
+  font-size: 20px;
+  color: orange;
+}
+
+/* classe */
+.paragrafo-1 {
+  font-size: 25px;
+  color: darkgreen;
+}
+.paragrafo-2 {
+  font-size: 25px;
+  color: tomato;
+}
